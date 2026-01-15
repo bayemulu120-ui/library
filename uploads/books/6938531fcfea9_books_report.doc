@@ -1,0 +1,1 @@
+<html><meta charset="utf-8"><body><h1>Books Report</h1><table border="1" cellpadding="6" cellspacing="0"><tr><th>book_id</th><th>title</th><th>author</th><th>isbn</th><th>genre</th><th>year</th><th>quantity</th><th>available_copies</th></tr></table></body></html>

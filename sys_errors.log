@@ -1,0 +1,40 @@
+[28-Mar-2026 15:09:52 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1049): Unknown database 'library_managment_systems' in C:\xampp\htdocs\Library-management-system\config.php on line 16
+[28-Mar-2026 15:09:52 Europe/Berlin] Connection failed: Unknown database 'library_managment_systems'
+[28-Mar-2026 15:10:09 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1049): Unknown database 'library_managment_systems' in C:\xampp\htdocs\Library-management-system\config.php on line 16
+[28-Mar-2026 15:10:09 Europe/Berlin] Connection failed: Unknown database 'library_managment_systems'
+[28-Mar-2026 15:10:15 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1049): Unknown database 'library_managment_systems' in C:\xampp\htdocs\Library-management-system\config.php on line 16
+[28-Mar-2026 15:10:15 Europe/Berlin] Connection failed: Unknown database 'library_managment_systems'
+[28-Mar-2026 15:10:16 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/1049): Unknown database 'library_managment_systems' in C:\xampp\htdocs\Library-management-system\config.php on line 16
+[28-Mar-2026 15:10:16 Europe/Berlin] Connection failed: Unknown database 'library_managment_systems'
+[28-Mar-2026 15:11:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\Library-management-system\index.php:10
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Library-management-system\index.php on line 10
+[28-Mar-2026 15:11:32 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\Library-management-system\index.php:10
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Library-management-system\index.php on line 10
+[28-Mar-2026 15:11:41 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\Library-management-system\index.php:10
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Library-management-system\index.php on line 10
+[28-Mar-2026 15:12:03 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\Library-management-system\index.php:10
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Library-management-system\index.php on line 10
+[28-Mar-2026 15:12:05 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\Library-management-system\index.php:10
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Library-management-system\index.php on line 10
+[28-Mar-2026 15:12:11 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\Library-management-system\index.php:10
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Library-management-system\index.php on line 10
+[28-Mar-2026 15:14:20 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\Library-management-system\index.php:10
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Library-management-system\index.php on line 10
+[28-Mar-2026 15:14:48 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\Library-management-system\index.php:10
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Library-management-system\index.php on line 10
